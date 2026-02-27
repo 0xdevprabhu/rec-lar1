@@ -1,0 +1,113 @@
+/* --- Global Footer Setup --- */
+.footer-container {
+    background-color: #0b1120; /* Slightly darker than main background for contrast */
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 70px 5% 20px;
+    color: #94a3b8;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    z-index: 10;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 50px;
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Brand Section --- */
+.footer-brand {
+    flex: 2;
+    min-width: 280px;
+}
+
+.footer-brand h2 {
+    color: #f8fafc;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.footer-brand span {
+    background: linear-gradient(90deg, #8b5cf6, #d946ef);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.footer-brand p {
+    max-width: 320px;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* --- Links Section --- */
+.footer-links {
+    flex: 1;
+    min-width: 150px;
+}
+
+.footer-links h3 {
+    color: #f8fafc;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: #8b5cf6;
+    transform: translateX(5px); /* Hover பண்ணும்போது லேசா நகரும் எஃபெக்ட் */
+}
+
+/* --- Footer Bottom (Copyright) --- */
+.footer-bottom {
+    text-align: center;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.85rem;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 768px) {
+    .footer-container {
+        padding: 50px 20px 20px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-brand, .footer-links {
+        width: 100%;
+    }
+}

@@ -1,0 +1,141 @@
+/* --- Global Navbar Setup --- */
+.navbar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    z-index: 9999; /* எல்லாவற்றுக்கும் மேல தெரிய */
+    background: rgba(15, 23, 42, 0.75); /* Semi-transparent dark */
+    backdrop-filter: blur(12px); /* Glassmorphism Blur Effect */
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* --- Logo --- */
+.nav-logo {
+    cursor: pointer;
+}
+
+.nav-logo h2 {
+    font-size: 1.8rem;
+    color: #f8fafc;
+    margin: 0;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.nav-logo span {
+    background: linear-gradient(90deg, #8b5cf6, #d946ef);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* --- Desktop Menu --- */
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* --- Buttons in Navbar --- */
+.nav-btn-outline {
+    border: 1px solid rgba(139, 92, 246, 0.5);
+    color: #a78bfa;
+}
+
+.nav-btn-outline:hover {
+    background: rgba(139, 92, 246, 0.1);
+    color: #fff;
+    border-color: #8b5cf6;
+}
+
+.nav-btn-primary {
+    background: linear-gradient(90deg, #8b5cf6, #d946ef);
+    color: white !important;
+    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+}
+
+.nav-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 92, 246, 0.5);
+}
+
+.nav-btn-danger {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444 !important;
+}
+
+.nav-btn-danger:hover {
+    background: #ef4444;
+    color: white !important;
+}
+
+/* --- Mobile Menu Icon --- */
+.mobile-toggle {
+    display: none;
+    font-size: 1.8rem;
+    color: #f8fafc;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+/* --- Responsive Design (Mobile & Tablet) --- */
+@media (max-width: 768px) {
+    .mobile-toggle {
+        display: block; /* Show hamburger icon */
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(15, 23, 42, 0.95);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        flex-direction: column;
+        padding: 20px 5%;
+        box-sizing: border-box;
+        gap: 15px;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0); /* Hidden by default using clip-path for animation */
+        transition: clip-path 0.4s ease-in-out;
+    }
+
+    .nav-links.active {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); /* Slide down effect */
+    }
+
+    .nav-item {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        display: block;
+    }
+}

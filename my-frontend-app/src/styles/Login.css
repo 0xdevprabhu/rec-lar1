@@ -1,0 +1,210 @@
+/* Global Container */
+.login-container {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #0f172a; /* Deep Dark Background */
+    font-family: 'Poppins', sans-serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2000;
+}
+
+/* --- Left Side: Visuals --- */
+.login-visual {
+    flex: 1.2;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.85) 0%, rgba(118, 75, 162, 0.85) 100%),
+                url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80');
+    background-blend-mode: overlay;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 60px;
+    color: white;
+    position: relative;
+}
+
+.brand-content h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.brand-content p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.visual-footer {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* --- Right Side: Form --- */
+.login-form-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0f172a;
+    padding: 40px;
+    position: relative;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    background: #1e293b; 
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.form-wrapper h2 {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.subtitle {
+    color: #94a3b8;
+    margin-bottom: 30px;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.input-group label {
+    display: block;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-align: left;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 16px;
+    background: #334155;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.input-group input:focus {
+    border-color: #8b5cf6;
+    background: #1e293b;
+    box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.1);
+}
+
+.input-group input::placeholder {
+    color: #64748b;
+}
+
+/* Forgot Password Link */
+.forgot-password {
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: 25px;
+}
+
+.forgot-password a {
+    color: #a78bfa;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.forgot-password a:hover {
+    color: #c084fc;
+    text-decoration: underline;
+}
+
+/* Button */
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(90deg, #8b5cf6, #d946ef);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(139, 92, 246, 0.3);
+}
+
+.submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(139, 92, 246, 0.4);
+}
+
+.submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Register Link */
+.register-redirect {
+    margin-top: 25px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.register-redirect a {
+    color: #c084fc;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.register-redirect a:hover {
+    text-decoration: underline;
+}
+
+/* --- Responsive Design (Mobile & Tablet) --- */
+@media (max-width: 900px) {
+    .login-visual {
+        display: none; /* Hide visual on smaller screens */
+    }
+    
+    .login-form-section {
+        flex: 1;
+        padding: 20px;
+    }
+
+    .form-wrapper {
+        padding: 30px 25px;
+        box-shadow: none;
+        background: transparent;
+        border: none;
+    }
+
+    .login-container {
+        position: relative;
+        height: auto;
+        min-height: 100vh;
+        overflow-y: auto;
+    }
+} 
